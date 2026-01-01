@@ -1,0 +1,61 @@
+# ====================
+# Python
+# ====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ====================
+# Virtual Environment
+# ====================
+venv/
+env/
+ENV/
+.venv/
+
+# ====================
+# Database & Data
+# ====================
+data/system_data.db
+
+# ====================
+# Generated Files
+# ====================
+receipts/*.txt
+
+# ====================
+# IDE & Editors
+# ====================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+
+# ====================
+# Utility/Debug Scripts
+# ====================
+check_admin.py
+fix_ids.py
+get_users.py
+get_users_simple.py
+InventorySystem/
+
+# ====================
+# System Files
+# ====================
+.DS_Store
+Thumbs.db
+*.log
+*.bak
+*.tmp
+
+# ====================
+# Distribution
+# ====================
+dist/
+build/
+*.egg-info/
